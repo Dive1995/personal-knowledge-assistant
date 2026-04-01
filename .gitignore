@@ -1,0 +1,7 @@
+.venv
+.env
+.DS_STORE
+.vscode
+settings.json
+chat_history.db
+__pycache__

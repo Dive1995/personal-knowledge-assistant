@@ -1,0 +1,7 @@
+pypdf
+google-genai
+pinecone
+python-dotenv
+langchain
+langchain-google-genai
+langchain_mcp_adapters
